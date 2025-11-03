@@ -2,6 +2,9 @@
 
 In the project directory, you can run:
 
+### `npm install`
+package are install then.
+
 ### `npm start`
 
 Runs the app in the development mode.\
